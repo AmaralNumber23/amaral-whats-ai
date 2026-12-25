@@ -1,0 +1,130 @@
+
+> amaral-whats-ai@1.6.0 test
+> node --test
+
+TAP version 13
+# (node:516) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: audit persists metadata only
+ok 1 - audit persists metadata only
+  ---
+  duration_ms: 15.569449
+  type: 'test'
+  ...
+# Subtest: contact allowlist rejects groups and malformed IDs
+ok 2 - contact allowlist rejects groups and malformed IDs
+  ---
+  duration_ms: 0.45967
+  type: 'test'
+  ...
+# Subtest: isolamento de bancos
+ok 3 - isolamento de bancos
+  ---
+  duration_ms: 2.831518
+  type: 'test'
+  ...
+# Subtest: POST local autorizado
+ok 4 - POST local autorizado
+  ---
+  duration_ms: 1.008682
+  type: 'test'
+  ...
+# Subtest: bloqueia POST sem token ou origem
+ok 5 - bloqueia POST sem token ou origem
+  ---
+  duration_ms: 0.44003
+  type: 'test'
+  ...
+# Subtest: bloqueia host e origem externos
+ok 6 - bloqueia host e origem externos
+  ---
+  duration_ms: 0.299343
+  type: 'test'
+  ...
+# Subtest: opt-out explícito
+ok 7 - opt-out explícito
+  ---
+  duration_ms: 3.467688
+  type: 'test'
+  ...
+# Subtest: configuração valida e deduplica
+ok 8 - configuração valida e deduplica
+  ---
+  duration_ms: 1.376096
+  type: 'test'
+  ...
+# Subtest: indicadores derivados
+ok 9 - indicadores derivados
+  ---
+  duration_ms: 4.085563
+  type: 'test'
+  ...
+# Subtest: janela de atendimento expira e rejeita futuro
+ok 10 - janela de atendimento expira e rejeita futuro
+  ---
+  duration_ms: 4.005484
+  type: 'test'
+  ...
+# Subtest: bloqueia quando pausado
+ok 11 - bloqueia quando pausado
+  ---
+  duration_ms: 1.288315
+  type: 'test'
+  ...
+# Subtest: separa canais e contatos
+ok 12 - separa canais e contatos
+  ---
+  duration_ms: 0.301145
+  type: 'test'
+  ...
+# (node:550) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: serviços externos desativados por padrão
+ok 13 - serviços externos desativados por padrão
+  ---
+  duration_ms: 1.173026
+  type: 'test'
+  ...
+# Subtest: agendamento vencido não envia após longa interrupção
+ok 14 - agendamento vencido não envia após longa interrupção
+  ---
+  duration_ms: 2.230799
+  type: 'test'
+  ...
+# (node:556) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: agenda exige aprovação, autorização e não duplica
+ok 15 - agenda exige aprovação, autorização e não duplica
+  ---
+  duration_ms: 3.457624
+  type: 'test'
+  ...
+# Subtest: falha não reenvia automaticamente
+ok 16 - falha não reenvia automaticamente
+  ---
+  duration_ms: 1.079707
+  type: 'test'
+  ...
+# Subtest: validação rejeita horário passado e destinatário inválido
+ok 17 - validação rejeita horário passado e destinatário inválido
+  ---
+  duration_ms: 0.61579
+  type: 'test'
+  ...
+# (node:582) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: persistência, deduplicação e isolamento de contatos
+ok 18 - persistência, deduplicação e isolamento de contatos
+  ---
+  duration_ms: 18.766498
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 297.678854
