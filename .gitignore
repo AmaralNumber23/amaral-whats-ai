@@ -1,6 +1,10 @@
 .env
 node_modules/
 .wwebjs_auth/
+.wwebjs_auth_v2/
 .wwebjs_cache/
 
 data/
+
+.installed-commit
+backups/
